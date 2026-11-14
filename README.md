@@ -38,6 +38,6 @@ Training sentences in <b>13 Indian and South Asian languages</b> from any local 
 
 <br>
 
-`PyTorch` `Hugging Face` `LoRA / QLoRA` `RAG` `NER` `Ollama` `FastAPI` `Docker`
+`PyTorch` `Hugging Face` `LLM-as-a-judge` `RAG` `NER` `Ollama` `FastAPI` `Docker`
 
 Open to AI/ML, GenAI and LLM engineering roles in Bengaluru, Hyderabad or remote.
