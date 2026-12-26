@@ -2,7 +2,7 @@
 
 I'm an AI Engineer. I build tools for LLM apps and AI agents, then measure how well they really work.
 
-**Open to full-time AI roles** in Bengaluru, Hyderabad or remote. I can join immediately.
+**Open to full-time AI roles** in Bengaluru, Hyderabad or remote.
 
 [Portfolio](https://manish-maurya.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/manish-maurya-6492bb249/) &nbsp;·&nbsp; [Email](mailto:manish.maurya0408@gmail.com)
 
